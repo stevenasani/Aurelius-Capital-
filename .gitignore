@@ -1,0 +1,25 @@
+# AURELIUS Capital — prepared 2026-12-08 for the GitHub upload (nothing published yet)
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+# Secrets / local config — never commit a real key
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+# Local data (SQLite DB, registry, knowledge graph, generated reports)
+data/*.db
+data/*.sqlite*
+data/*.jsonl
+data/*.json
+data/demo/
+data/reports/
+# OS / editor
+.DS_Store
