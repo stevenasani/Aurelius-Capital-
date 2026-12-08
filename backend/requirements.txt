@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2
+sqlalchemy>=2
+httpx>=0.27
+pytest>=8
+python-dotenv>=1.0
+reportlab>=5  # Fase 5: PDF reali dei report (§23); senza, l'endpoint risponde 501
