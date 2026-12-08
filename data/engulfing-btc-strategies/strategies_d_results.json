@@ -1,0 +1,301 @@
+{
+  "frozen": "ipotesi D, regole congelate 2026-12-08, seed 42",
+  "source": "Binance Vision klines BTCUSDT spot (stessi CSV di ABC)",
+  "cost_rt_pct": 0.24,
+  "risk_usd": 100.0,
+  "change_vs_C_C0": "solo lo stop: fisso a 2,0x ATR(14) della barra trigger; target 2R, time-exit 24h, costi, periodi identici",
+  "periods": {
+    "IS": [
+      "2026-09-01T00:00:00+00:00",
+      "2026-12-01T00:00:00+00:00"
+    ],
+    "OOS1": [
+      "2026-03-01T00:00:00+00:00",
+      "2026-09-01T00:00:00+00:00"
+    ],
+    "OOS2": [
+      "2026-01-01T00:00:00+00:00",
+      "2026-03-01T00:00:00+00:00"
+    ]
+  },
+  "hypotheses": {
+    "D": {
+      "1h_IS": {
+        "label": "D_1h_IS",
+        "n_trades": 4,
+        "win_rate": 0.0,
+        "expectancy_R_gross": -0.8579184529106838,
+        "expectancy_R_net": -1.0468729396031113,
+        "ci95_low": null,
+        "ci95_high": null,
+        "profit_factor_net": 0.0,
+        "max_dd_R": 4.187491758412445,
+        "pct_TP": 0.0,
+        "pct_SL": 50.0,
+        "pct_TIME": 50.0,
+        "cost_R_per_trade": 0.1889544866924275,
+        "pnl_net_usd": -418.74917584124455,
+        "n_long": 2,
+        "n_short": 2,
+        "by_month": {
+          "2026-09": {
+            "n": 2,
+            "exp_net_R": -0.9378927409196027
+          },
+          "2026-10": {
+            "n": 1,
+            "exp_net_R": -1.1592562726511586
+          },
+          "2026-11": {
+            "n": 1,
+            "exp_net_R": -1.1524500039220813
+          }
+        },
+        "long_exp_net_R": -0.9378927409196027,
+        "short_exp_net_R": -1.15585313828662,
+        "n_signals": 4,
+        "n_skipped": 0,
+        "timeframe": "1h",
+        "period": "IS",
+        "risk_atr_median": 2.0,
+        "random_mean_exp_net_R": -0.1713853090554091,
+        "random_p2_5": -1.2546103899185796,
+        "random_p97_5": 1.0176946103576885,
+        "random_p_ge_real": 0.913
+      },
+      "1h_OOS1": {
+        "label": "D_1h_OOS1",
+        "n_trades": 19,
+        "win_rate": 26.31578947368421,
+        "expectancy_R_gross": 0.200980817520785,
+        "expectancy_R_net": -0.002181184128022573,
+        "ci95_low": -0.5600123906773503,
+        "ci95_high": 0.577988082425017,
+        "profit_factor_net": 0.9961482662170202,
+        "max_dd_R": 6.087716699360554,
+        "pct_TP": 26.31578947368421,
+        "pct_SL": 36.84210526315789,
+        "pct_TIME": 36.84210526315789,
+        "cost_R_per_trade": 0.20316200164880757,
+        "pnl_net_usd": -4.144249843242889,
+        "n_long": 11,
+        "n_short": 8,
+        "by_month": {
+          "2026-03": {
+            "n": 3,
+            "exp_net_R": 0.6532199360993183
+          },
+          "2026-04": {
+            "n": 3,
+            "exp_net_R": -0.1637455000655995
+          },
+          "2026-05": {
+            "n": 4,
+            "exp_net_R": 0.24762374015671956
+          },
+          "2026-06": {
+            "n": 2,
+            "exp_net_R": -1.1800775563997221
+          },
+          "2026-07": {
+            "n": 4,
+            "exp_net_R": -0.2770242332202344
+          },
+          "2026-08": {
+            "n": 3,
+            "exp_net_R": 0.322630426173306
+          }
+        },
+        "long_exp_net_R": 0.06556431694098143,
+        "short_exp_net_R": -0.09533124809790308,
+        "n_signals": 19,
+        "n_skipped": 0,
+        "timeframe": "1h",
+        "period": "OOS1",
+        "risk_atr_median": 2.0,
+        "random_mean_exp_net_R": -0.2171264285501576,
+        "random_p2_5": -0.7196896496717536,
+        "random_p97_5": 0.3274758690343705,
+        "random_p_ge_real": 0.214
+      },
+      "1h_OOS2": {
+        "label": "D_1h_OOS2",
+        "n_trades": 5,
+        "win_rate": 20.0,
+        "expectancy_R_gross": -0.1274129910484481,
+        "expectancy_R_net": -0.3245582879321403,
+        "ci95_low": -1.0043176740118156,
+        "ci95_high": 0.654701623306426,
+        "profit_factor_net": 0.5014795325183609,
+        "max_dd_R": 2.7333898689637266,
+        "pct_TP": 20.0,
+        "pct_SL": 40.0,
+        "pct_TIME": 40.0,
+        "cost_R_per_trade": 0.1971452968836922,
+        "pnl_net_usd": -162.27914396607014,
+        "n_long": 2,
+        "n_short": 3,
+        "by_month": {
+          "2026-01": {
+            "n": 3,
+            "exp_net_R": 0.20903001444643246
+          },
+          "2026-02": {
+            "n": 2,
+            "exp_net_R": -1.1249407414999995
+          }
+        },
+        "long_exp_net_R": 0.5552992146515124,
+        "short_exp_net_R": -0.9111299563212422,
+        "n_signals": 5,
+        "n_skipped": 0,
+        "timeframe": "1h",
+        "period": "OOS2",
+        "risk_atr_median": 2.0,
+        "random_mean_exp_net_R": -0.049677874627293284,
+        "random_p2_5": -1.1470811546529784,
+        "random_p97_5": 1.1501857151365062,
+        "random_p_ge_real": 0.663
+      }
+    },
+    "D0": {
+      "1h_IS": {
+        "label": "D0_1h_IS",
+        "n_trades": 74,
+        "win_rate": 21.62162162162162,
+        "expectancy_R_gross": -0.00448255267662684,
+        "expectancy_R_net": -0.28078964368615444,
+        "ci95_low": -0.5517104675741018,
+        "ci95_high": -0.0002612824879915356,
+        "profit_factor_net": 0.5918378689435361,
+        "max_dd_R": 27.95080046985163,
+        "pct_TP": 21.62162162162162,
+        "pct_SL": 41.891891891891895,
+        "pct_TIME": 36.486486486486484,
+        "cost_R_per_trade": 0.27630709100952755,
+        "pnl_net_usd": -2077.8433632775427,
+        "n_long": 25,
+        "n_short": 49,
+        "by_month": {
+          "2026-09": {
+            "n": 25,
+            "exp_net_R": -0.4163831313410266
+          },
+          "2026-10": {
+            "n": 25,
+            "exp_net_R": -0.6055109289155963
+          },
+          "2026-11": {
+            "n": 24,
+            "exp_net_R": 0.1987049114016727
+          }
+        },
+        "long_exp_net_R": -0.588607385831137,
+        "short_exp_net_R": -0.12373977524483677,
+        "n_signals": 74,
+        "n_skipped": 0,
+        "timeframe": "1h",
+        "period": "IS",
+        "risk_atr_median": 2.0,
+        "random_mean_exp_net_R": -0.16512949955600226,
+        "random_p2_5": -0.44636930715702894,
+        "random_p97_5": 0.11002229420589238,
+        "random_p_ge_real": 0.799
+      },
+      "1h_OOS1": {
+        "label": "D0_1h_OOS1",
+        "n_trades": 148,
+        "win_rate": 23.64864864864865,
+        "expectancy_R_gross": 0.1601950796791853,
+        "expectancy_R_net": -0.10516375257593258,
+        "ci95_low": -0.3053093378352684,
+        "ci95_high": 0.09322218986177586,
+        "profit_factor_net": 0.8249931786351433,
+        "max_dd_R": 30.435365493296874,
+        "pct_TP": 23.64864864864865,
+        "pct_SL": 33.78378378378378,
+        "pct_TIME": 42.567567567567565,
+        "cost_R_per_trade": 0.26535883225511786,
+        "pnl_net_usd": -1556.4235381238022,
+        "n_long": 81,
+        "n_short": 67,
+        "by_month": {
+          "2026-03": {
+            "n": 24,
+            "exp_net_R": 0.2984896464049503
+          },
+          "2026-04": {
+            "n": 24,
+            "exp_net_R": -0.1880192461615775
+          },
+          "2026-05": {
+            "n": 29,
+            "exp_net_R": -0.23058149640369366
+          },
+          "2026-06": {
+            "n": 24,
+            "exp_net_R": -0.18301981706074122
+          },
+          "2026-07": {
+            "n": 22,
+            "exp_net_R": -0.45020584501373934
+          },
+          "2026-08": {
+            "n": 25,
+            "exp_net_R": 0.11073370433552804
+          }
+        },
+        "long_exp_net_R": -0.07940363358285277,
+        "short_exp_net_R": -0.13630658300040221,
+        "n_signals": 148,
+        "n_skipped": 0,
+        "timeframe": "1h",
+        "period": "OOS1",
+        "risk_atr_median": 2.0,
+        "random_mean_exp_net_R": -0.20642070562614354,
+        "random_p2_5": -0.3927985084810349,
+        "random_p97_5": -0.012280128807744916,
+        "random_p_ge_real": 0.141
+      },
+      "1h_OOS2": {
+        "label": "D0_1h_OOS2",
+        "n_trades": 50,
+        "win_rate": 32.0,
+        "expectancy_R_gross": 0.32711275739657986,
+        "expectancy_R_net": 0.06521342596725768,
+        "ci95_low": -0.2805012991725065,
+        "ci95_high": 0.42972305226510893,
+        "profit_factor_net": 1.1185016210179162,
+        "max_dd_R": 9.482650550857603,
+        "pct_TP": 32.0,
+        "pct_SL": 34.0,
+        "pct_TIME": 34.0,
+        "cost_R_per_trade": 0.2618993314293221,
+        "pnl_net_usd": 326.0671298362884,
+        "n_long": 18,
+        "n_short": 32,
+        "by_month": {
+          "2026-01": {
+            "n": 25,
+            "exp_net_R": -0.054987976098304074
+          },
+          "2026-02": {
+            "n": 25,
+            "exp_net_R": 0.18541482803281945
+          }
+        },
+        "long_exp_net_R": -0.26486830784828896,
+        "short_exp_net_R": 0.2508844012385027,
+        "n_signals": 50,
+        "n_skipped": 0,
+        "timeframe": "1h",
+        "period": "OOS2",
+        "risk_atr_median": 2.0,
+        "random_mean_exp_net_R": -0.07439590449825435,
+        "random_p2_5": -0.403238057765729,
+        "random_p97_5": 0.2628619207220814,
+        "random_p_ge_real": 0.221
+      }
+    }
+  }
+}
