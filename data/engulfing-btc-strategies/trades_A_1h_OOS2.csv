@@ -1,0 +1,2 @@
+entry_time,exit_time,direction,entry,stop,risk,R_gross,cost_R,R_net,outcome,bars,reason
+1770656400,1770732000,long,70093.0,68231.56278571428,1861.4372142857142,-1.0,0.0903727499960572,-1.0903727499960572,SL,22,
